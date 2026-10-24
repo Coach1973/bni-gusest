@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>你的假設對了嗎？｜BNI 來賓接待培訓工作坊 · 互動教材</title>
+<meta name="description" content="45 分鐘來賓接待工作坊互動教材：假設前提決定行為，行為決定結果。三個單元、三個練習、課後自我檢核。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f5efe4; --paper-2:#ece4d5; --card:#fbf8f2;
+  --ink:#1d1a16; --ink-2:#4a443b; --ink-3:#7a7266;
+  --line:#d9cfbd; --red:#b5122b; --red-ink:#8e0d21; --red-wash:#f4dcd9;
+  --ok:#2f6b4f; --ok-wash:#dcebe2;
+  --serif:"Noto Serif TC","Songti TC",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --r:14px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#16130f;--paper-2:#1f1b16;--card:#211d18;--ink:#f1ebe0;--ink-2:#cfc6b7;--ink-3:#9a9183;
+  --line:#3a342c;--red:#e0475c;--red-ink:#ff8a98;--red-wash:#3a1b1f;--ok:#7cc59f;--ok-wash:#1c2f25}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.75 var(--sans);-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(120,100,70,.06) 1px,transparent 1px);background-size:4px 4px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:900;letter-spacing:.01em;line-height:1.25;margin:0}
+p{margin:0 0 1em}
+button,textarea,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.eyebrow{font:500 13px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.muted{color:var(--ink-3)}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{font:900 18px/1 var(--serif);white-space:nowrap;text-decoration:none;color:var(--ink)}
+.brand b{color:var(--red)}
+.bar nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+.bar nav a{font-size:14px;text-decoration:none;color:var(--ink-2);padding:8px 12px;border-radius:999px;white-space:nowrap}
+.bar nav a:hover{background:var(--paper-2)}
+.bar nav a.on{background:var(--ink);color:var(--paper)}
+.progress{position:absolute;left:0;bottom:-1px;height:3px;background:var(--red);width:0;transition:width .15s linear}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:72px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(48px,7.4vw,96px);line-height:1.05;letter-spacing:-.01em}
+.hero h1 .q{color:var(--red)}
+.hero .lede{font:700 22px/1.6 var(--serif);margin:28px 0 8px}
+.hero .sub{color:var(--ink-2);max-width:30em}
+.hero figure{margin:0;position:relative}
+.hero figure img{border-radius:var(--r);aspect-ratio:16/10;object-fit:cover;box-shadow:0 30px 60px -30px rgba(60,30,10,.45)}
+.stamp{position:absolute;left:-26px;bottom:-26px;width:120px;height:120px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font:900 15px/1.3 var(--serif);transform:rotate(-8deg);box-shadow:0 10px 30px -10px rgba(140,10,30,.6)}
+.stamp span{font:900 40px/1 var(--serif);display:block}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--ink);background:transparent;padding:12px 22px;border-radius:999px;font-weight:700;cursor:pointer;text-decoration:none;color:var(--ink);transition:transform .15s var(--ease),background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn.small{padding:8px 14px;font-size:14px}
+.btn:active{transform:translateY(1px)}
+
+/* ---------- agenda ---------- */
+.agenda{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);margin:48px 0 0}
+.agenda a{display:block;padding:24px 24px 28px 0;text-decoration:none;color:inherit;border-right:1px solid var(--line);position:relative}
+.agenda a+a{padding-left:24px}
+.agenda a:last-child{border-right:0}
+.agenda .n{font:900 64px/1 var(--serif);color:var(--red);opacity:.9}
+.agenda h3{font-size:22px;margin:8px 0 6px}
+.agenda p{font-size:15px;color:var(--ink-2);margin:0 0 10px}
+.agenda .t{font:500 12px/1 var(--mono);color:var(--ink-3);letter-spacing:.06em}
+.agenda .done-mark{position:absolute;top:24px;right:20px;font-size:12px;color:var(--ok);font-weight:700;opacity:0}
+.agenda a.visited .done-mark{opacity:1}
+.agenda a:hover h3{color:var(--red)}
+
+/* ---------- unit chapters ---------- */
+.unit-open{background:var(--ink);color:var(--paper);margin-top:96px;padding:88px 0 80px;position:relative;overflow:hidden}
+.unit-open .big{position:absolute;right:-20px;top:-60px;font:900 clamp(220px,34vw,420px)/1 var(--serif);color:rgba(255,255,255,.05);pointer-events:none}
+.unit-open .eyebrow{color:#ff8a98}
+.unit-open h2{font-size:clamp(40px,6vw,72px);margin:18px 0 22px}
+.unit-open .kicker{font:700 20px/1.6 var(--serif);max-width:28em;color:#e9e1d3}
+.ask{margin-top:36px;max-width:640px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:22px}
+.ask label{display:block;font-weight:700;margin-bottom:10px}
+.ask textarea{width:100%;min-height:80px;background:transparent;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:12px;color:#fff;resize:vertical}
+.saved{font-size:12px;color:var(--ink-3);margin-top:6px;min-height:1em}
+.unit-open .saved{color:#a99f90}
+
+section.block{padding:88px 0 0}
+.head{display:grid;grid-template-columns:200px 1fr;gap:32px;margin-bottom:36px;align-items:start}
+.head .eyebrow{padding-top:12px;line-height:1.5}
+.head h2{font-size:clamp(30px,4vw,44px)}
+.head p{margin:14px 0 0;color:var(--ink-2);max-width:40em}
+
+/* chain */
+.chain{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:14px}
+.link{border-radius:var(--r);padding:26px;min-height:190px;transition:background .35s var(--ease),color .35s,border-color .35s}
+.link .lab{font:500 13px/1 var(--mono);letter-spacing:.08em;opacity:.85}
+.link .txt{font:900 24px/1.5 var(--serif);margin-top:14px}
+.l1{background:var(--red);color:#fff}
+.l2{background:#5d5850;color:#fff}
+.l3{border:2px solid var(--red);background:var(--card)}
+.l3 .lab{color:var(--red)}
+.arrow{align-self:center;color:var(--red);font-size:30px;font-weight:900}
+.chain.flip .l1{background:var(--ok)}
+.chain.flip .l3{border-color:var(--ok)}
+.chain.flip .l3 .lab{color:var(--ok)}
+.chain.flip .arrow{color:var(--ok)}
+.switch-row{display:flex;align-items:center;gap:16px;margin-top:22px;flex-wrap:wrap}
+.toggle{position:relative;display:inline-flex;background:var(--paper-2);border-radius:999px;padding:4px;border:1px solid var(--line)}
+.toggle button{border:0;background:transparent;padding:9px 18px;border-radius:999px;cursor:pointer;font-weight:700;color:var(--ink-2);font-size:15px}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.quote-line{font:700 20px/1.7 var(--serif);border-left:0;margin:34px 0 0;padding:20px 0 0;border-top:1px solid var(--line);max-width:36em}
+
+/* two-col case cards */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.card h3{font-size:22px;margin-bottom:8px}
+.case-story{font-size:16px;color:var(--ink-2);margin-bottom:22px}
+.who{font:500 13px/1 var(--mono);letter-spacing:.08em;color:var(--ink-3)}
+.verdict{font:900 56px/1.1 var(--serif);margin:12px 0}
+.case-pick{cursor:pointer;text-align:left;width:100%;transition:transform .2s var(--ease),border-color .2s,box-shadow .2s}
+.case-pick:hover{transform:translateY(-2px)}
+.case-pick .reveal{max-height:0;overflow:hidden;opacity:0;transition:max-height .4s var(--ease),opacity .3s}
+.case-pick[aria-expanded="true"] .reveal{max-height:200px;opacity:1}
+.case-pick.edison[aria-expanded="true"]{border-color:var(--ink-3)}
+.case-pick.tesla[aria-expanded="true"]{border-color:var(--red);box-shadow:0 0 0 3px var(--red-wash)}
+.case-pick .tesla-v{color:var(--red)}
+.tap{font-size:13px;color:var(--ink-3);margin-top:6px}
+
+/* motives */
+.motive{position:relative;overflow:hidden}
+.motive .sym{font:900 88px/1 var(--serif);position:absolute;right:20px;top:6px;opacity:.12}
+.example{margin-top:20px;padding:20px 24px;border-radius:var(--r);background:var(--paper-2)}
+.pitch{margin-top:20px}
+.pitch .toggle{margin-bottom:14px}
+.pitch-out{font:700 19px/1.7 var(--serif);min-height:3.4em;padding:18px 22px;border-radius:var(--r);border:1px dashed var(--red);background:var(--card)}
+
+/* stone vs float */
+.float-wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center}
+.float-wrap figure{margin:0}
+.float-wrap img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover}
+.belief{display:flex;flex-direction:column;gap:14px}
+.belief button{all:unset;cursor:pointer;display:block;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;background:var(--card);transition:border-color .2s,background .2s}
+.belief button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.belief .bt{font:900 19px/1.4 var(--serif)}
+.belief .bq{font-size:16px;color:var(--ink-2);margin-top:8px;display:none}
+.belief button[aria-expanded="true"] .bq{display:block}
+.belief button.stone[aria-expanded="true"]{background:var(--paper-2);border-color:var(--ink-3)}
+.belief button.ring[aria-expanded="true"]{border-color:var(--red);background:var(--red-wash)}
+.note{font-size:15px;color:var(--ink-2);margin-top:6px}
+
+/* exercise */
+.exercise{margin-top:88px;border:2px solid var(--ink);border-radius:20px;background:var(--card);overflow:hidden}
+.ex-top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:24px 30px;border-bottom:1px solid var(--line);background:var(--paper-2)}
+.ex-top h3{font-size:26px}
+.ex-body{padding:30px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:28px}
+.step .num{font:900 40px/1 var(--serif);color:var(--red)}
+.step h4{margin:8px 0 4px;font-size:18px}
+.step p{font-size:15px;color:var(--ink-2);margin:0}
+.fields{display:grid;gap:16px}
+.fields.three{grid-template-columns:repeat(3,1fr)}
+.field label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.field textarea,.field input{width:100%;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:12px 14px;resize:vertical;min-height:96px}
+.field input{min-height:0}
+.field textarea:focus,.field input:focus{border-color:var(--red);outline:none;box-shadow:0 0 0 3px var(--red-wash)}
+.outcome{margin-top:22px;font-size:15px;padding:14px 18px;border-radius:10px;background:var(--ok-wash);color:var(--ok);font-weight:700}
+
+/* timer */
+.timer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.btn{white-space:nowrap}
+.timer .clock{font:500 30px/1 var(--mono);min-width:5ch;font-variant-numeric:tabular-nums}
+.timer .phase{font-size:13px;color:var(--ink-3);min-width:7em}
+.timer.running .clock{color:var(--red)}
+.timer.finished .clock{color:var(--ok)}
+
+/* assumption cards */
+.assume-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.ac{perspective:1000px;min-height:210px}
+.ac-inner{position:relative;width:100%;height:100%;min-height:210px;transition:transform .55s var(--ease);transform-style:preserve-3d}
+.ac.flipped .ac-inner{transform:rotateY(180deg)}
+.ac-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:var(--r);padding:22px;display:flex;flex-direction:column}
+.ac-front{background:var(--card);border:1px solid var(--line)}
+.ac-back{background:var(--ink);color:var(--paper);transform:rotateY(180deg)}
+.ac .idx{font:500 12px/1 var(--mono);letter-spacing:.1em;color:var(--ink-3)}
+.ac-back .idx{color:#ff8a98}
+.ac .say{font:900 21px/1.5 var(--serif);margin:12px 0 auto}
+.ac-back .say{font-size:19px}
+.ac .flipbtn{align-self:flex-start;margin-top:14px;border:0;background:none;padding:0;color:var(--red);font-weight:700;cursor:pointer;font-size:14px}
+.ac-back .flipbtn{color:#ff8a98}
+.ac .mine{display:flex;align-items:center;gap:8px;font-size:14px;margin-top:10px;color:var(--ink-2);cursor:pointer}
+.ac .mine input{accent-color:var(--red);width:18px;height:18px}
+.ac.picked .ac-front{border-color:var(--red);box-shadow:0 0 0 3px var(--red-wash)}
+.flip-count{font:500 14px/1 var(--mono);color:var(--ink-3)}
+.group-label{font:700 15px/1 var(--sans);margin:30px 0 14px;display:flex;gap:12px;align-items:baseline}
+.group-label span{font-weight:400;color:var(--ink-3);font-size:14px}
+
+/* altitude */
+.alt{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
+.alt img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover}
+.alt-levels{display:flex;flex-direction:column-reverse;gap:10px;margin:20px 0}
+.lvl{all:unset;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding:16px 20px;border-radius:var(--r);border:1px solid var(--line);background:var(--card);transition:all .25s var(--ease)}
+.lvl:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.lvl .bar-v{width:10px;border-radius:5px;background:var(--line);transition:background .25s}
+.lvl[data-l="1"] .bar-v{height:28px}.lvl[data-l="2"] .bar-v{height:44px}.lvl[data-l="3"] .bar-v{height:60px}
+.lvl .nm{font:900 18px/1.3 var(--serif)}
+.lvl .see{font-size:15px;color:var(--ink-2)}
+.lvl[aria-pressed="true"]{border-color:var(--red);background:var(--red-wash)}
+.lvl[aria-pressed="true"] .bar-v{background:var(--red)}
+.alt-hint{font-size:15px;font-weight:700;color:var(--red);min-height:1.6em}
+
+/* regret */
+.regret .card{position:relative}
+.regret .tag{display:inline-block;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.regret .ok .tag{background:var(--ok-wash);color:var(--ok)}
+.regret .bad{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.regret .bad .tag{background:var(--red);color:#fff}
+.regret .bad p{color:#d9d0c1}
+
+/* principle 1 story */
+.story{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+.story blockquote{margin:0;font:700 20px/1.85 var(--serif);padding:30px;background:var(--card);border-radius:var(--r);border:1px solid var(--line);position:relative}
+.story blockquote::before{content:"「";position:absolute;top:-28px;left:16px;font:900 80px/1 var(--serif);color:var(--red)}
+.story blockquote strong{color:var(--red)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 26px 44px}
+.tl li::before{content:"";position:absolute;left:4px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.tl h4{margin:0 0 4px;font-size:17px}
+.tl p{margin:0;font-size:15px;color:var(--ink-2)}
+
+/* three layers */
+.layers-wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center}
+.layers-wrap img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover}
+.layers{display:flex;flex-direction:column;gap:12px}
+.layer{border-radius:var(--r);border:1px solid var(--line);background:var(--card);padding:20px 22px;opacity:.35;transform:translateX(8px);transition:all .35s var(--ease)}
+.layer.show{opacity:1;transform:none}
+.layer:nth-child(2){margin-left:20px}.layer:nth-child(3){margin-left:40px;border-color:var(--red)}
+.layer .lv{font:500 12px/1 var(--mono);letter-spacing:.1em;color:var(--red)}
+.layer .qq{font:900 20px/1.5 var(--serif);margin:8px 0 6px}
+.layer .aa{font-size:15px;color:var(--ink-2)}
+.layer .aa::before{content:"來賓：";font-weight:700;color:var(--ink-3)}
+.layer-ctrl{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+
+/* invite scripts */
+.scripts{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.script{background:var(--red);color:#fff;border-radius:var(--r);padding:28px;display:flex;flex-direction:column}
+.script.alt2{background:var(--ink)}
+.script .when{font-size:14px;opacity:.85}
+.script .line{font:900 26px/1.55 var(--serif);margin:14px 0 22px;flex:1}
+.script .btn{border-color:rgba(255,255,255,.6);color:#fff;align-self:flex-start}
+
+/* simulator */
+.sim{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+.bubble{display:inline-block;max-width:34em;padding:14px 20px;border-radius:18px 18px 18px 4px;background:var(--paper-2);font-weight:500;margin-bottom:18px}
+.bubble.me{border-radius:18px 18px 4px 18px;background:var(--ink);color:var(--paper)}
+.sim-row{display:flex}.sim-row.r{justify-content:flex-end}
+.choices{display:grid;gap:10px;margin-top:6px}
+.choice{text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:14px 18px;cursor:pointer;transition:border-color .15s,background .15s;font-size:16px}
+.choice:hover{border-color:var(--ink-3)}
+.choice.right{border-color:var(--ok);background:var(--ok-wash)}
+.choice.wrong{border-color:var(--red);background:var(--red-wash)}
+.feedback{margin-top:14px;font-size:15px;min-height:1.6em}
+.feedback b{font-family:var(--serif)}
+
+/* checklist */
+.check-wrap{display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:start}
+.ring{position:relative;width:220px;height:220px}
+.ring svg{transform:rotate(-90deg)}
+.ring .val{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:900 54px/1 var(--serif)}
+.ring .val small{display:block;font:500 13px/1.4 var(--sans);color:var(--ink-3);margin-top:6px}
+.checks{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.checks li{border-bottom:1px solid var(--line)}
+.checks label{display:flex;gap:16px;align-items:center;padding:18px 4px;cursor:pointer;font:700 18px/1.5 var(--serif)}
+.checks input{appearance:none;flex:none;width:26px;height:26px;border:2px solid var(--ink-3);border-radius:7px;display:grid;place-items:center;cursor:pointer;transition:all .15s}
+.checks input:checked{background:var(--red);border-color:var(--red)}
+.checks input:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.checks input:checked+span{color:var(--ink-3);text-decoration:line-through;text-decoration-color:var(--red)}
+
+/* quiz */
+.quiz{display:grid;gap:18px}
+.qz{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.qz h4{font:900 19px/1.5 var(--serif);margin:0 0 14px}
+.qz .opts{display:grid;gap:8px}
+.score{font:900 22px/1.4 var(--serif);margin-top:8px}
+
+/* takeaway */
+.take{margin-top:110px;background:var(--red);color:#fff;padding:110px 0;text-align:center;position:relative;overflow:hidden}
+.take .eyebrow{color:#ffd4d9}
+.take h2{font-size:clamp(34px,5.4vw,64px);margin:24px auto 30px;max-width:16em;line-height:1.4}
+.take p{font:700 20px/1.6 var(--serif);opacity:.92}
+.take .q-mark{position:absolute;font:900 520px/1 var(--serif);color:rgba(255,255,255,.07);left:50%;top:50%;transform:translate(-50%,-52%);pointer-events:none}
+.take .cta-row{justify-content:center}
+.take .btn{border-color:#fff;color:#fff}
+.take .btn.primary{background:#fff;color:var(--red)}
+footer{padding:36px 0 48px;font-size:14px;color:var(--ink-3)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:12px 22px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:all .25s var(--ease);z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+@media (max-width:900px){
+  .hero-grid,.float-wrap,.alt,.story,.layers-wrap,.check-wrap{grid-template-columns:1fr}
+  .head{grid-template-columns:1fr;gap:10px}
+  .agenda{grid-template-columns:1fr}
+  .agenda a,.agenda a+a{padding:22px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .chain{grid-template-columns:1fr}
+  .arrow{transform:rotate(90deg);justify-self:center}
+  .duo,.scripts,.steps,.fields.three{grid-template-columns:1fr}
+  .stamp{left:auto;right:12px;bottom:-30px;width:96px;height:96px;font-size:13px}
+  .stamp span{font-size:30px}
+  .brand small{display:none}
+  .ring{margin:0 auto}
+}
+@media print{
+  .bar,.cta-row,.timer,.layer-ctrl,.sim,.toast,.flipbtn{display:none!important}
+  body{background:#fff}
+  .unit-open,.take{background:#fff!important;color:#000!important}
+  .ac-inner{transform:none!important}.ac-back{position:static;transform:none;margin-top:8px}
+  .layer{opacity:1;transform:none}
+  section,.exercise{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">BNI <b>·</b> 來賓接待 <small class="muted" style="font:500 13px var(--sans)">互動教材</small></a>
+    <nav aria-label="章節">
+      <a href="#agenda">流程</a>
+      <a href="#u1">單元一</a>
+      <a href="#u2">單元二</a>
+      <a href="#u3">單元三</a>
+      <a href="#check">自我檢核</a>
+      <a href="#quiz">小測驗</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">來賓接待工作坊 · 45 分鐘</p>
+      <h1>你的假設<br>對了嗎<span class="q">？</span></h1>
+      <p class="lede">假設前提決定行為，行為決定結果。</p>
+      <p class="sub">接待時，別在來賓開口前替他下結論。這份互動教材陪你走完三個單元、三個練習，最後帶走一張每次接待都用得上的自我檢核表。</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#u1">開始第一單元 →</a>
+        <a class="btn" href="#check">直接看檢核表</a>
+      </div>
+    </div>
+    <figure>
+      <img src="assets/hero.webp" width="1600" height="900" alt="早晨的商務交流早餐會，一位穿西裝的會員在門口笑著迎接一位略顯遲疑的來賓，背景是正在交流的會員們">
+      <div class="stamp"><div><span>45</span>分鐘</div></div>
+    </figure>
+  </div>
+
+  <div class="wrap" id="agenda">
+    <div class="agenda">
+      <a href="#u1" data-unit="u1"><span class="done-mark">✓ 已讀</span>
+        <div class="n">01</div><h3>假設前提決定一切</h3>
+        <p>假設如何影響行為與結果<br>練習：拆解一次自己的接待經驗</p>
+        <div class="t">講解 10 分鐘＋練習 5 分鐘</div></a>
+      <a href="#u2" data-unit="u2"><span class="done-mark">✓ 已讀</span>
+        <div class="n">02</div><h3>常見的錯誤假設</h3>
+        <p>七個常見假設、看需求的高度<br>練習：找出自己的接待盲點</p>
+        <div class="t">講解 10 分鐘＋練習 5 分鐘</div></a>
+      <a href="#u3" data-unit="u3"><span class="done-mark">✓ 已讀</span>
+        <div class="n">03</div><h3>三個接待原則</h3>
+        <p>不預設立場、問三層、明確邀請<br>練習：兩人一組演練接待對話</p>
+        <div class="t">講解 10 分鐘＋練習 5 分鐘</div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ UNIT 1 ============ -->
+<section class="unit-open" id="u1" data-unit-sec="u1">
+  <div class="big" aria-hidden="true">01</div>
+  <div class="wrap">
+    <p class="eyebrow">單元一 · 講解 10 分鐘＋練習 5 分鐘</p>
+    <h2>假設前提決定一切</h2>
+    <p class="kicker">開場提問：你上一次對一個人的判斷，後來證明是錯的，是什麼時候？</p>
+    <div class="ask">
+      <label for="n-open">花 30 秒，寫下你想到的那一次</label>
+      <textarea id="n-open" data-save="open" placeholder="例如：我以為他對這個行業沒興趣……"></textarea>
+      <div class="saved" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="block">
+    <div class="head">
+      <p class="eyebrow">單元一 · 核心觀念</p>
+      <div>
+        <h2>假設前提不對，後面一切都不對</h2>
+        <p>切換下方開關，看看只換掉「假設」這一格，後面兩格會跟著怎麼變。</p>
+      </div>
+    </div>
+    <div class="chain" id="chain" aria-live="polite">
+      <div class="link l1"><div class="lab">1 · 假設前提</div><div class="txt" data-a="「他很忙，應該不會來。」" data-b="「他很忙，正需要團隊與系統。」">「他很忙，應該不會來。」</div></div>
+      <div class="arrow" aria-hidden="true">➜</div>
+      <div class="link l2"><div class="lab">2 · 行為</div><div class="txt" data-a="不邀請、不追問、不爭取" data-b="主動邀請、問三層、陪到會議結束">不邀請、不追問、不爭取</div></div>
+      <div class="arrow" aria-hidden="true">➜</div>
+      <div class="link l3"><div class="lab">3 · 結果</div><div class="txt" data-a="優秀的人去了別的分會" data-b="他有機會看見自己需要的">優秀的人去了別的分會</div></div>
+    </div>
+    <div class="switch-row">
+      <div class="toggle" role="group" aria-label="切換假設">
+        <button type="button" aria-pressed="true" data-chain="a">原本的假設</button>
+        <button type="button" aria-pressed="false" data-chain="b">換一個假設</button>
+      </div>
+      <span class="muted" style="font-size:15px">同一位來賓，只差在你心裡的那一句話。</span>
+    </div>
+    <p class="quote-line">人生與事業上遇到的困難，幾乎都能追回到某個假設。<br>想改變結果，先從改變假設開始。</p>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <p class="eyebrow">單元一 · 案例</p>
+      <div>
+        <h2>同一個問題，兩種假設</h2>
+        <p>一個流傳很廣的故事：愛迪生修不好一個電機問題，開出重金請特斯拉解決。點開兩張卡，看各自的假設帶出什麼行動。</p>
+      </div>
+    </div>
+    <div class="duo">
+      <button type="button" class="card case-pick edison" aria-expanded="false">
+        <div class="who">愛迪生的假設</div>
+        <div class="verdict">「無解」</div>
+        <div class="reveal"><p style="margin:0">既然無解，就不會再找方法。</p></div>
+        <div class="tap">點一下看結果</div>
+      </button>
+      <button type="button" class="card case-pick tesla" aria-expanded="false">
+        <div class="who">特斯拉的假設</div>
+        <div class="verdict tesla-v">「有解」</div>
+        <div class="reveal"><p style="margin:0">相信有解，才會動手找出解法。</p></div>
+        <div class="tap">點一下看結果</div>
+      </button>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <p class="eyebrow">單元一 · 案例</p>
+      <div><h2>人的行為只有兩個動機</h2></div>
+    </div>
+    <div class="duo">
+      <div class="card motive"><div class="sym" aria-hidden="true">＋</div>
+        <h3>追求快樂</h3><p style="margin:0">兩個快樂之間，人會選比較大的那個。</p></div>
+      <div class="card motive"><div class="sym" aria-hidden="true">－</div>
+        <h3>避開痛苦</h3><p style="margin:0">兩個痛苦之間，人會選比較小的那個。</p></div>
+    </div>
+    <div class="example"><b>例如暑假作業：</b>前半個暑假去玩是追求快樂；快開學才趕作業，是為了避開處罰。</div>
+    <div class="pitch">
+      <p style="font-weight:700;margin:26px 0 10px">用在邀請來賓：不只說加入的好處，也讓對方看見「維持現狀」的代價。</p>
+      <div class="toggle" role="group" aria-label="邀請角度">
+        <button type="button" aria-pressed="true" data-pitch="gain">說加入的好處</button>
+        <button type="button" aria-pressed="false" data-pitch="cost">說維持現狀的代價</button>
+      </div>
+      <div class="pitch-out" id="pitch-out" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <p class="eyebrow">單元一 · 案例</p>
+      <div><h2>你抱著的信念，是石頭還是游泳圈？</h2><p>點開兩個信念，看看你手上抱著的是哪一個。</p></div>
+    </div>
+    <div class="float-wrap">
+      <figure><img src="assets/float.webp" width="1448" height="1086" loading="lazy" alt="海面下一人抱著灰色石頭往下沉，海面上另一人靠著紅色游泳圈輕鬆漂浮"></figure>
+      <div class="belief">
+        <button type="button" class="stone" aria-expanded="false">
+          <div class="bt">抱著石頭，只會往下沉</div>
+          <div class="bq">「做生意要很多招數和技巧。」<br><span class="muted">結果：做得很累，也很算計。</span></div>
+        </button>
+        <button type="button" class="ring" aria-expanded="false">
+          <div class="bt">抱著游泳圈，才能浮起來</div>
+          <div class="bq">「誠信、誠懇就是最好的方法；優秀的人喜歡跟優秀的人在一起。」</div>
+        </button>
+        <p class="note">信念不是固定的：在群體中跟人交流，才能不斷放下舊信念、換上更好的。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exercise 1 -->
+  <section class="exercise" id="ex1" aria-labelledby="ex1-h">
+    <div class="ex-top">
+      <div><p class="eyebrow">單元一 · 練習與研討 · 5 分鐘</p><h3 id="ex1-h">拆解一次自己的接待經驗</h3></div>
+      <div class="timer" data-phases='[["個人書寫",180],["兩人討論",120]]'>
+        <span class="clock">05:00</span><span class="phase">準備開始</span>
+        <button type="button" class="btn small t-start">開始計時</button>
+        <button type="button" class="btn small t-reset" aria-label="重設計時器">重設</button>
+      </div>
+    </div>
+    <div class="ex-body">
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h4>想一位來賓</h4><p>想一位最近接待過、或曾決定不邀請的人。</p></div>
+        <div class="step"><div class="num">2</div><h4>寫下三格</h4><p>當時我的假設是什麼？我因此做了什麼？結果如何？</p></div>
+        <div class="step"><div class="num">3</div><h4>兩人討論</h4><p>如果換一個假設，我的行為和結果會有什麼不同？</p></div>
+      </div>
+      <div class="fields three">
+        <div class="field"><label for="e1a">當時我的假設</label><textarea id="e1a" data-save="e1a" placeholder="「他應該不需要……」"></textarea></div>
+        <div class="field"><label for="e1b">我因此做了什麼</label><textarea id="e1b" data-save="e1b" placeholder="沒有邀請、沒有追問……"></textarea></div>
+        <div class="field"><label for="e1c">結果如何</label><textarea id="e1c" data-save="e1c" placeholder="他後來……"></textarea></div>
+      </div>
+      <div class="fields" style="margin-top:16px">
+        <div class="field"><label for="e1d">如果換一個假設，會有什麼不同？</label><textarea id="e1d" data-save="e1d" style="min-height:70px"></textarea></div>
+      </div>
+      <div class="saved" aria-live="polite"></div>
+      <div class="outcome">完成後你會有：一份「假設 → 行為 → 結果」的拆解。</div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ UNIT 2 ============ -->
+<section class="unit-open" id="u2" data-unit-sec="u2">
+  <div class="big" aria-hidden="true">02</div>
+  <div class="wrap">
+    <p class="eyebrow">單元二 · 講解 10 分鐘＋練習 5 分鐘</p>
+    <h2>常見的錯誤假設</h2>
+    <p class="kicker">你在來賓開口前，就替他下了結論嗎？</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="block">
+    <div class="head">
+      <p class="eyebrow">單元二 · 錯誤假設 1–7</p>
+      <div>
+        <h2>先替來賓下判斷，就等於先關上門</h2>
+        <p>翻開每張卡看「換個角度想」，並勾出<b>你最常有的兩個</b>，它們會自動帶進本單元的練習。</p>
+      </div>
+    </div>
+    <div class="group-label">假設 1–4 <span>先替來賓下判斷，就等於先關上門</span><span class="flip-count" id="flip-count" style="margin-left:auto">已翻開 0 / 7</span></div>
+    <div class="assume-grid" id="assume-a"></div>
+    <div class="group-label">假設 5–7 <span>你不開口，他就不會主動申請</span></div>
+    <div class="assume-grid" id="assume-b"></div>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <p class="eyebrow">單元二 · 關鍵觀念</p>
+      <div><h2>你站的高度，決定你看得到的需求</h2><p>點選三種眼光，看同一位來賓在你眼中會變成什麼樣子。</p></div>
+    </div>
+    <div class="alt">
+      <img src="assets/altitude.jpg" width="1448" height="1086" loading="lazy" alt="三個人站在高低不同的山階上，站在最高處的人看見城市、工廠與家園的全景">
+      <div>
+        <div class="alt-levels" role="group" aria-label="選擇眼光高度">
+          <button type="button" class="lvl" data-l="1" aria-pressed="false"><span class="bar-v"></span><span><span class="nm">業務的眼光</span><br><span class="see">只看到他要不要更多生意</span></span></button>
+          <button type="button" class="lvl" data-l="2" aria-pressed="false"><span class="bar-v"></span><span><span class="nm">經理的眼光</span><br><span class="see">看到他在管理、帶人上的需要</span></span></button>
+          <button type="button" class="lvl" data-l="3" aria-pressed="true"><span class="bar-v"></span><span><span class="nm">董事長的眼光</span><br><span class="see">看到公司文化、系統、接班傳承的需要</span></span></button>
+        </div>
+        <p class="alt-hint" id="alt-hint" aria-live="polite">← 用這個高度看來賓</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block regret">
+    <div class="head">
+      <p class="eyebrow">單元二 · 關鍵觀念</p>
+      <div><h2>最可惜的，是沒有開口</h2></div>
+    </div>
+    <div class="duo">
+      <div class="card ok"><span class="tag">可以接受</span><h3>開口爭取了，他還是選了別人</h3><p style="margin:0">盡力了，也尊重對方的選擇。</p></div>
+      <div class="card bad"><span class="tag">最可惜</span><h3>沒有開口，他去了別的分會</h3><p style="margin:0">連爭取的機會都沒有給自己。</p></div>
+    </div>
+    <div class="float-wrap" style="margin-top:28px">
+      <figure><img src="assets/door.webp" width="1448" height="1086" loading="lazy" alt="一隻手輕輕推開半掩的門，溫暖的光從門縫灑進來"></figure>
+      <p style="font:700 22px/1.7 var(--serif);margin:0">這不只關於來賓接待，也關於你怎麼招募人才、怎麼面對客戶。</p>
+    </div>
+  </section>
+
+  <!-- Exercise 2 -->
+  <section class="exercise" id="ex2" aria-labelledby="ex2-h">
+    <div class="ex-top">
+      <div><p class="eyebrow">單元二 · 練習與研討 · 5 分鐘</p><h3 id="ex2-h">找出自己的接待盲點</h3></div>
+      <div class="timer" data-phases='[["勾選與改寫",150],["小組討論",150]]'>
+        <span class="clock">05:00</span><span class="phase">準備開始</span>
+        <button type="button" class="btn small t-start">開始計時</button>
+        <button type="button" class="btn small t-reset" aria-label="重設計時器">重設</button>
+      </div>
+    </div>
+    <div class="ex-body">
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h4>勾出兩個</h4><p>從七個常見假設中，勾出你最常有的兩個。</p></div>
+        <div class="step"><div class="num">2</div><h4>換個說法</h4><p>把這兩個假設，各改寫成一句提醒自己的話。</p></div>
+        <div class="step"><div class="num">3</div><h4>小組討論</h4><p>這個假設曾讓你錯過哪一位來賓？下次要怎麼做？</p></div>
+      </div>
+      <div id="blind-fields" class="fields"></div>
+      <div class="fields" style="margin-top:16px">
+        <div class="field"><label for="e2c">這個假設曾讓我錯過哪一位來賓？下次要怎麼做？</label><textarea id="e2c" data-save="e2c" style="min-height:70px"></textarea></div>
+      </div>
+      <div class="saved" aria-live="polite"></div>
+      <div class="outcome">完成後你會有：兩個接待盲點，以及給自己的提醒句。</div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ UNIT 3 ============ -->
+<section class="unit-open" id="u3" data-unit-sec="u3">
+  <div class="big" aria-hidden="true">03</div>
+  <div class="wrap">
+    <p class="eyebrow">單元三 · 講解 10 分鐘＋練習 5 分鐘</p>
+    <h2>三個接待原則</h2>
+    <p class="kicker">不預設立場、問三層、明確邀請</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="block">
+    <div class="head">
+      <p class="eyebrow">單元三 · 原則 1</p>
+      <div><h2>不預設立場，把接待過程做到位</h2></div>
+    </div>
+    <div class="story">
+      <blockquote>他被熱情邀請去參訪，原本沒打算加入，也沒人逼他。但他在現場看到律師、設計師、大型廣告業者——平常很難接觸的人，在這裡每週都能見到。<br><strong>他自己發現了自己需要的東西。</strong>
+        <div class="muted" style="font:500 13px var(--mono);margin-top:14px;letter-spacing:.08em">— 一位來賓的經驗</div></blockquote>
+      <ol class="tl">
+        <li><h4>我們的責任</h4><p>從他到場一路陪到會議結束，讓他有機會看見自己需要的。</p></li>
+        <li><h4>他的選擇</h4><p>來賓帶著自己的假設來；好的接待過程，會讓他自己改變想法。</p></li>
+        <li><h4>連鎖效應</h4><p>一位自認不需要的資深老闆，看見接班的價值後，推薦給他的老闆圈。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <p class="eyebrow">單元三 · 原則 2</p>
+      <div><h2>問三層，找到他來的真正原因</h2><p>不夠熟，就別用表面現象替他決定。借用保險業的做法，一層一層往下問——按「往下問一層」逐步展開。</p></div>
+    </div>
+    <div class="layers-wrap">
+      <img src="assets/dialogue.webp" width="1448" height="1086" loading="lazy" alt="兩位商務人士在咖啡館小桌兩側真誠交談，其中一人身體前傾專注聆聽">
+      <div>
+        <div class="layers" id="layers">
+          <div class="layer show"><div class="lv">第一層</div><div class="qq">「你的事業現在怎麼樣？」</div><div class="aa">「還不錯啊。」</div></div>
+          <div class="layer"><div class="lv">第二層</div><div class="qq">「怎麼個好法？」</div><div class="aa">他會說出具體的情況。</div></div>
+          <div class="layer"><div class="lv">第三層</div><div class="qq">「這麼好了，你還希望哪裡更好？」</div><div class="aa">他說出的那個點，就是他來的原因。</div></div>
+        </div>
+        <div class="layer-ctrl">
+          <button type="button" class="btn primary small" id="layer-next">往下問一層 ↓</button>
+          <button type="button" class="btn small" id="layer-reset">重來</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <p class="eyebrow">單元三 · 原則 3</p>
+      <div><h2>發出明確的邀請</h2><p>很多來賓從來沒被清楚邀請過。你沒有開口，他也不好意思主動說要申請。</p></div>
+    </div>
+    <div class="scripts">
+      <div class="script"><div class="when">邀請時可以這樣說</div><div class="line">「我很希望我們分會可以有你這個行業。」</div><button type="button" class="btn small copy">複製這句話</button></div>
+      <div class="script alt2"><div class="when">他說「我再去別的分會看看」時</div><div class="line">「你想再看看的是哪一部分？」</div><button type="button" class="btn small copy">複製這句話</button></div>
+    </div>
+
+    <div class="sim" aria-labelledby="sim-h">
+      <p class="eyebrow">情境模擬</p>
+      <h3 id="sim-h" style="font-size:24px;margin:8px 0 22px">會議結束了，來賓對你說……</h3>
+      <div id="sim-log"></div>
+      <div class="choices" id="sim-choices"></div>
+      <div class="feedback" id="sim-fb" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- Exercise 3 -->
+  <section class="exercise" id="ex3" aria-labelledby="ex3-h">
+    <div class="ex-top">
+      <div><p class="eyebrow">單元三 · 練習與研討 · 5 分鐘</p><h3 id="ex3-h">兩人一組，演練一次接待對話</h3></div>
+      <div class="timer" data-phases='[["第一輪演練",120],["交換角色",120],["互相回饋",60]]'>
+        <span class="clock">05:00</span><span class="phase">準備開始</span>
+        <button type="button" class="btn small t-start">開始計時</button>
+        <button type="button" class="btn small t-reset" aria-label="重設計時器">重設</button>
+      </div>
+    </div>
+    <div class="ex-body">
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h4>分配角色</h4><p>一人當接待者，一人當來賓。來賓先說：「我再去別的分會看看。」</p></div>
+        <div class="step"><div class="num">2</div><h4>問三層＋邀請</h4><p>接待者用三層提問找出原因，最後說出一句明確的邀請。</p></div>
+        <div class="step"><div class="num">3</div><h4>交換與回饋</h4><p>2 分鐘後交換角色；最後 1 分鐘互相說一個做得好的地方。</p></div>
+      </div>
+      <div class="fields">
+        <div class="field"><label for="e3a">我找到的來賓真正原因</label><input id="e3a" data-save="e3a"></div>
+        <div class="field"><label for="e3b">我說出的那一句邀請</label><input id="e3b" data-save="e3b" placeholder="「我很希望我們分會可以有你這個行業。」"></div>
+        <div class="field"><label for="e3c">夥伴說我做得好的地方</label><input id="e3c" data-save="e3c"></div>
+      </div>
+      <div class="saved" aria-live="polite"></div>
+      <div class="outcome">完成後你會有：一段練習過的接待對話與一句邀請。</div>
+    </div>
+  </section>
+
+  <!-- CHECKLIST -->
+  <section class="block" id="check">
+    <div class="head">
+      <p class="eyebrow">課後使用</p>
+      <div><h2>每次接待後的自我檢核</h2><p>每接待完一位來賓，就回來勾一次。勾選會保存在這台裝置上。</p></div>
+    </div>
+    <div class="check-wrap">
+      <div>
+        <div class="ring" aria-hidden="true">
+          <svg width="220" height="220" viewBox="0 0 220 220"><circle cx="110" cy="110" r="96" fill="none" stroke="var(--line)" stroke-width="12"/><circle id="ring-fg" cx="110" cy="110" r="96" fill="none" stroke="var(--red)" stroke-width="12" stroke-linecap="round" stroke-dasharray="603.2" stroke-dashoffset="603.2" style="transition:stroke-dashoffset .4s var(--ease)"/></svg>
+          <div class="val"><div><span id="ring-n">0</span>/6<small id="ring-msg">開始檢核吧</small></div></div>
+        </div>
+        <div class="cta-row" style="justify-content:center"><button type="button" class="btn small" id="check-reset">清空，下一位來賓</button></div>
+      </div>
+      <ul class="checks" id="checks">
+        <li><label><input type="checkbox"><span>沒有在他開口前，就替他決定需不需要</span></label></li>
+        <li><label><input type="checkbox"><span>至少問了三層，聽到他來的原因</span></label></li>
+        <li><label><input type="checkbox"><span>用董事長的高度看他的需求</span></label></li>
+        <li><label><input type="checkbox"><span>一路陪到會議結束，讓他看見自己需要的</span></label></li>
+        <li><label><input type="checkbox"><span>發出了一句明確的邀請</span></label></li>
+        <li><label><input type="checkbox"><span>他說要再想想時，問了「為什麼」</span></label></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="block" id="quiz">
+    <div class="head">
+      <p class="eyebrow">複習</p>
+      <div><h2>四題小測驗</h2><p>選一個答案，立刻看解說。</p></div>
+    </div>
+    <div class="quiz" id="quiz-list"></div>
+    <p class="score" id="quiz-score" aria-live="polite"></p>
+  </section>
+</div>
+
+<section class="take">
+  <div class="q-mark" aria-hidden="true">？</div>
+  <div class="wrap" style="position:relative">
+    <p class="eyebrow">Takeaway · 一句話總結今天所學</p>
+    <h2>先問清楚，再明確邀請；<br>他的選擇，讓他自己做。</h2>
+    <p>下一次接待，先問自己：我的假設對了嗎？</p>
+    <div class="cta-row" style="margin-top:34px">
+      <button type="button" class="btn primary" id="export">下載我的練習筆記</button>
+      <button type="button" class="btn" onclick="window.print()">列印這份教材</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">BNI 來賓接待培訓工作坊 · 2026.10.13 · 你的假設對了嗎？　｜　筆記與勾選只保存在你自己的瀏覽器中。</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const KEY='bni-assume-v1';
+const store=JSON.parse(localStorage.getItem(KEY)||'{}');
+const save=()=>localStorage.setItem(KEY,JSON.stringify(store));
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),1800)};
+
+/* progress + nav highlight */
+const prog=$('#progress'), navLinks=$$('.bar nav a');
+const onScroll=()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const secs=['agenda','u1','u2','u3','check','quiz'].map(id=>document.getElementById(id));
+let ioNav;
+function markVisited(){const v=store.visited||{};$$('.agenda a').forEach(a=>a.classList.toggle('visited',!!v[a.dataset.unit]))}
+ioNav=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+  navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+  const u=e.target.dataset.unitSec;if(u){store.visited=store.visited||{};store.visited[u]=1;save();markVisited()}}),{rootMargin:'-35% 0px -60% 0px'});
+secs.forEach(s=>s&&ioNav.observe(s));markVisited();
+
+/* autosave fields */
+const bindSave=el=>{const k=el.dataset.save;if(store.n&&store.n[k])el.value=store.n[k];
+  el.addEventListener('input',()=>{store.n=store.n||{};store.n[k]=el.value;save();
+    const s=el.closest('.ask,.ex-body')?.querySelector('.saved');if(s){s.textContent='已自動儲存 ✓';clearTimeout(s._h);s._h=setTimeout(()=>s.textContent='',1600)}})};
+$$('[data-save]').forEach(bindSave);
+
+/* chain toggle */
+$$('[data-chain]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.chain;
+  $$('[data-chain]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $('#chain').classList.toggle('flip',v==='b');$$('#chain .txt').forEach(t=>t.textContent=t.dataset[v])}));
+
+/* edison/tesla, beliefs */
+$$('.case-pick, .belief button').forEach(b=>b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);const tap=b.querySelector('.tap');if(tap)tap.textContent=o?'點一下看結果':'再點一下收起'}));
+
+/* pitch */
+const pitches={gain:'「加入之後，你每週都能見到律師、設計師、大型廣告業者——平常很難接觸到的人。」',
+ cost:'「如果維持現在這樣，再過一年，你的人脈和系統會在哪裡？你想帶的人、想傳承的事，還是只能一個人扛。」'};
+const po=$('#pitch-out');po.textContent=pitches.gain;
+$$('[data-pitch]').forEach(b=>b.addEventListener('click',()=>{$$('[data-pitch]').forEach(x=>x.setAttribute('aria-pressed',x===b));po.textContent=pitches[b.dataset.pitch]}));
+
+/* assumptions */
+const A=[['「他不需要。」','不夠熟就先問，讓他自己決定'],['「他很忙，不會來。」','忙，正是他需要團隊與系統的理由'],['「他只缺生意。」','他來，是為了環境、人脈與傳承'],['「他比我厲害，我不敢。」','先把自己該做的做到位'],
+ ['「他會不會加入，先算算。」','只管把接待流程做到位'],['「他想加入，自己會說。」','你不開口，他不好意思申請'],['「他要再看看，就算了。」','敢問「為什麼」，先理解他']];
+store.picked=store.picked||[];const flipped=new Set();
+A.forEach(([s,r],i)=>{const d=document.createElement('div');d.className='ac';d.innerHTML=
+ `<div class="ac-inner"><div class="ac-face ac-front"><div class="idx">常見的假設 · ${String(i+1).padStart(2,'0')}</div><div class="say">${s}</div>
+ <label class="mine"><input type="checkbox" data-i="${i}">這是我常有的</label><button type="button" class="flipbtn" aria-label="翻開：${s} 換個角度想">換個角度想 →</button></div>
+ <div class="ac-face ac-back" aria-hidden="true"><div class="idx">換個角度想 · ${String(i+1).padStart(2,'0')}</div><div class="say">${r}</div><button type="button" class="flipbtn" tabindex="-1">← 翻回來</button></div></div>`;
+ (i<4?$('#assume-a'):$('#assume-b')).appendChild(d);
+ const [fb,bb]=$$('.flipbtn',d),back=$('.ac-back',d),front=$('.ac-front',d);
+ const flip=on=>{d.classList.toggle('flipped',on);back.setAttribute('aria-hidden',!on);front.setAttribute('aria-hidden',on);bb.tabIndex=on?0:-1;fb.tabIndex=on?-1:0;(on?bb:fb).focus({preventScroll:true});
+   if(on){flipped.add(i);$('#flip-count').textContent=`已翻開 ${flipped.size} / 7`}};
+ fb.onclick=()=>flip(true);bb.onclick=()=>flip(false);
+ const cb=$('input',d);cb.checked=store.picked.includes(i);d.classList.toggle('picked',cb.checked);
+ cb.onchange=()=>{if(cb.checked&&store.picked.length>=2){cb.checked=false;toast('先勾兩個就好，可取消其他的再換');return}
+   store.picked=cb.checked?[...store.picked,i]:store.picked.filter(x=>x!==i);save();d.classList.toggle('picked',cb.checked);renderBlind()};
+});
+function renderBlind(){const box=$('#blind-fields');box.innerHTML='';
+ if(!store.picked.length){box.innerHTML='<p class="muted" style="margin:0">↑ 先到上方七張卡片勾出你最常有的兩個假設，這裡會出現改寫欄位。</p>';return}
+ store.picked.forEach(i=>{const w=document.createElement('div');w.className='field';
+  w.innerHTML=`<label for="bl${i}">盲點：${A[i][0]} → 改寫成一句提醒自己的話</label><input id="bl${i}" data-save="bl${i}" placeholder="例如：${A[i][1]}">`;box.appendChild(w);bindSave($('input',w))})}
+renderBlind();
+
+/* altitude */
+const hints={1:'這個高度只看得到「生意」——容易判斷他「只缺生意」。',2:'看見管理與帶人的需要，對話開始變得不一樣。',3:'← 用這個高度看來賓：文化、系統、接班傳承。'};
+$$('.lvl').forEach(b=>b.addEventListener('click',()=>{$$('.lvl').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#alt-hint').textContent=hints[b.dataset.l]}));
+
+/* three layers */
+let layer=1;const L=$$('#layers .layer'),nx=$('#layer-next');
+nx.onclick=()=>{if(layer<3){L[layer].classList.add('show');layer++}if(layer===3){nx.textContent='找到原因了 ✓';nx.disabled=true}};
+$('#layer-reset').onclick=()=>{layer=1;L.forEach((l,i)=>l.classList.toggle('show',i===0));nx.textContent='往下問一層 ↓';nx.disabled=false};
+
+/* copy */
+$$('.copy').forEach(b=>b.onclick=()=>{const t=b.parentElement.querySelector('.line').textContent;
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('已複製：'+t),()=>toast('請長按文字手動複製'))});
+
+/* simulator */
+const SIM=[
+ {guest:'謝謝今天的接待，不過我想再去別的分會看看。',
+  opts:[['好的，沒問題，有空再來玩！',0,'這就是「他要再看看，就算了」的假設——你沒開口，就連理解他的機會都放掉了。'],
+        ['你想再看看的是哪一部分？',1,'很好！敢問「為什麼」，先理解他，而不是替他下結論。'],
+        ['我們分會是最好的，別的分會都比不上。',0,'急著說服，會讓對方防衛。先問，再邀請。']]},
+ {guest:'嗯……其實我們公司現在還不錯啊。',
+  opts:[['那太好了，看來你不太需要我們。',0,'又替他下了結論！「還不錯」只是第一層的表面回答。'],
+        ['怎麼個好法？',1,'對，進到第二層，讓他說出具體的情況。'],
+        ['那你最近生意量夠嗎？',0,'這是「業務的眼光」，只看到生意。往下問會看見更多。']]},
+ {guest:'今年營收成長不少，團隊也擴編了兩個人。',
+  opts:[['這麼好了，你還希望哪裡更好？',1,'第三層！他接下來說出的那個點，就是他來的原因。'],
+        ['恭喜恭喜！那我們保持聯絡。',0,'差一步就聽到真正的原因了，別在這裡停下來。'],
+        ['擴編之後管理很累吧？我猜你需要人脈。',0,'用猜的又是一種預設立場。讓他自己說。']]},
+ {guest:'老實說……我在想怎麼讓公司未來有人能接班。',
+  opts:[['這個我們分會應該幫不上忙。',0,'他說出的正是「董事長眼光」才看得見的需要——別替他關上門。'],
+        ['我很希望我們分會可以有你這個行業。這裡每週都能見到願意分享傳承經驗的老闆。',1,'明確的邀請！你開口了，選擇交給他自己做。'],
+        ['那你回去想想，想好再告訴我。',0,'「他想加入，自己會說」——你不開口，他不好意思申請。']]}];
+let si=0,good=0;const log=$('#sim-log'),ch=$('#sim-choices'),fb=$('#sim-fb');
+const bubble=(t,me)=>{const r=document.createElement('div');r.className='sim-row'+(me?' r':'');r.innerHTML=`<div class="bubble${me?' me':''}"></div>`;r.firstChild.textContent=t;log.appendChild(r)};
+function simStep(){ch.innerHTML='';if(si>=SIM.length){fb.innerHTML=`<b>演練完成：</b>${good} / ${SIM.length} 步一次就選對。`;
+   const b=document.createElement('button');b.className='btn small';b.textContent='再演練一次';b.onclick=()=>{si=0;good=0;log.innerHTML='';fb.textContent='';simStep()};ch.appendChild(b);return}
+ const s=SIM[si];bubble('來賓：'+s.guest,false);let tried=false;
+ s.opts.forEach(([t,ok,why])=>{const b=document.createElement('button');b.type='button';b.className='choice';b.textContent=t;
+  b.onclick=()=>{if(ok){if(!tried)good++;b.classList.add('right');fb.innerHTML='<b>✓ </b>'+why;$$('.choice',ch).forEach(x=>x.disabled=true);
+     setTimeout(()=>{bubble('你：'+t,true);si++;fb.textContent='';simStep()},1300)}
+   else{tried=true;b.classList.add('wrong');b.disabled=true;fb.innerHTML='<b>再想想：</b>'+why}};ch.appendChild(b)})}
+simStep();
+
+/* timers */
+$$('.timer').forEach(tm=>{const ph=JSON.parse(tm.dataset.phases),total=ph.reduce((a,p)=>a+p[1],0);
+ const clock=$('.clock',tm),phase=$('.phase',tm),st=$('.t-start',tm);let left=total,h=null;
+ const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+ const cur=()=>{let e=total-left;for(const[n,d]of ph){if(e<d)return n;e-=d}return '時間到'};
+ const draw=()=>{clock.textContent=fmt(left);phase.textContent=left===total&&!h?'準備開始':cur()};
+ const beep=()=>{try{const c=new (window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=880;g.gain.value=.08;o.start();o.stop(c.currentTime+.25)}catch(e){}};
+ st.onclick=()=>{if(h){clearInterval(h);h=null;st.textContent='繼續';tm.classList.remove('running');return}
+  if(left<=0)left=total;tm.classList.add('running');tm.classList.remove('finished');st.textContent='暫停';let last=cur();
+  h=setInterval(()=>{left--;const c=cur();if(c!==last){beep();toast('下一段：'+c);last=c}draw();
+   if(left<=0){clearInterval(h);h=null;tm.classList.remove('running');tm.classList.add('finished');st.textContent='再來一次';beep();phase.textContent='時間到 ✓'}},1000);draw()};
+ $('.t-reset',tm).onclick=()=>{clearInterval(h);h=null;left=total;st.textContent='開始計時';tm.classList.remove('running','finished');draw()};draw()});
+
+/* checklist */
+const cbs=$$('#checks input');store.check=store.check||[];
+const msgs=['開始檢核吧','起步了','繼續保持','過半了','快完成了','只差一項','這次接待很到位！'];
+const ring=()=>{const n=cbs.filter(c=>c.checked).length;$('#ring-n').textContent=n;$('#ring-msg').textContent=msgs[n];$('#ring-fg').style.strokeDashoffset=603.2*(1-n/6)};
+cbs.forEach((c,i)=>{c.checked=!!store.check[i];c.onchange=()=>{store.check[i]=c.checked;save();ring()}});ring();
+$('#check-reset').onclick=()=>{cbs.forEach(c=>c.checked=false);store.check=[];save();ring();toast('已清空，準備迎接下一位來賓')};
+
+/* quiz */
+const Q=[['想改變接待的結果，應該先從哪裡改起？',['更好的話術技巧','改變自己的假設','更多的會員人數'],1,'假設前提決定行為，行為決定結果。'],
+ ['來賓說「我們公司還不錯啊」，下一句最好問？',['那你應該不需要我們','怎麼個好法？','你生意量夠嗎？'],1,'這是三層提問的第二層，讓他說出具體情況。'],
+ ['用哪一種眼光看來賓，最能看見他真正的需要？',['業務的眼光','經理的眼光','董事長的眼光'],2,'董事長的眼光看得到文化、系統、接班傳承的需要。'],
+ ['以下哪一種情況「最可惜」？',['開口爭取了，他還是選了別人','沒有開口，他去了別的分會','他說要再想想'],1,'沒有開口，連爭取的機會都沒有給自己。']];
+let ans={};
+Q.forEach(([q,os,c,why],i)=>{const d=document.createElement('div');d.className='qz';d.innerHTML=`<h4>${i+1}. ${q}</h4><div class="opts" role="group" aria-label="第 ${i+1} 題選項"></div><div class="feedback" aria-live="polite"></div>`;
+ const box=$('.opts',d),f=$('.feedback',d);
+ os.forEach((o,j)=>{const b=document.createElement('button');b.type='button';b.className='choice';b.textContent=o;
+  b.onclick=()=>{if(i in ans)return;ans[i]=j===c;$$('.choice',box).forEach((x,k)=>{x.disabled=true;if(k===c)x.classList.add('right')});if(j!==c)b.classList.add('wrong');
+   f.innerHTML=(j===c?'<b>答對了！</b>':'<b>正確答案已標示：</b>')+why;
+   if(Object.keys(ans).length===Q.length){const s=Object.values(ans).filter(Boolean).length;$('#quiz-score').textContent=`你答對了 ${s} / ${Q.length} 題。`+(s===Q.length?'下一次接待，你已經準備好了。':'回到上面的單元再看一次吧。')}};box.appendChild(b)});
+ $('#quiz-list').appendChild(d)});
+
+/* export notes */
+$('#export').onclick=()=>{const n=store.n||{},g=k=>(n[k]||'（未填寫）').trim();
+ const lines=['你的假設對了嗎？— 來賓接待工作坊 練習筆記','匯出日期：'+new Date().toLocaleDateString('zh-TW'),'',
+  '【開場】我上一次判斷錯一個人：',g('open'),'',
+  '【練習一】拆解一次自己的接待經驗','假設：'+g('e1a'),'行為：'+g('e1b'),'結果：'+g('e1c'),'換個假設後：'+g('e1d'),'',
+  '【練習二】我的接待盲點',...(store.picked||[]).map(i=>A[i][0]+' → '+g('bl'+i)),'錯過的來賓／下次怎麼做：'+g('e2c'),'',
+  '【練習三】接待對話演練','來賓真正原因：'+g('e3a'),'我的邀請：'+g('e3b'),'夥伴回饋：'+g('e3c'),'',
+  '一句話總結：先問清楚，再明確邀請；他的選擇，讓他自己做。'];
+ const blob=new Blob(['﻿'+lines.join('\n')],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download='我的接待練習筆記.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('筆記已下載')};
+})();
+</script>
+</body>
+</html>
