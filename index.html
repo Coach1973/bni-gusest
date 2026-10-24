@@ -26,7 +26,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.75 var(--sans);-webkit-font-smoothing:antialiased;
+body{margin:0;background:var(--paper);color:var(--ink);font:400 20px/1.75 var(--sans);-webkit-font-smoothing:antialiased;
   background-image:radial-gradient(rgba(120,100,70,.06) 1px,transparent 1px);background-size:4px 4px}
 img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:var(--serif);font-weight:900;letter-spacing:.01em;line-height:1.25;margin:0}
@@ -34,16 +34,16 @@ p{margin:0 0 1em}
 button,textarea,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
-.eyebrow{font:500 13px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.eyebrow{font:500 20px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
 .muted{color:var(--ink-3)}
 
 /* ---------- top bar ---------- */
 .bar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;align-items:center;gap:20px;height:64px}
-.brand{font:900 18px/1 var(--serif);white-space:nowrap;text-decoration:none;color:var(--ink)}
+.brand{font:900 20px/1 var(--serif);white-space:nowrap;text-decoration:none;color:var(--ink)}
 .brand b{color:var(--red)}
 .bar nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
-.bar nav a{font-size:14px;text-decoration:none;color:var(--ink-2);padding:8px 12px;border-radius:999px;white-space:nowrap}
+.bar nav a{font-size:20px;text-decoration:none;color:var(--ink-2);padding:8px 12px;border-radius:999px;white-space:nowrap}
 .bar nav a:hover{background:var(--paper-2)}
 .bar nav a.on{background:var(--ink);color:var(--paper)}
 .progress{position:absolute;left:0;bottom:-1px;height:3px;background:var(--red);width:0;transition:width .15s linear}
@@ -57,13 +57,13 @@ button,textarea,input{font:inherit;color:inherit}
 .hero .sub{color:var(--ink-2);max-width:30em}
 .hero figure{margin:0;position:relative}
 .hero figure img{border-radius:var(--r);aspect-ratio:16/10;object-fit:cover;box-shadow:0 30px 60px -30px rgba(60,30,10,.45)}
-.stamp{position:absolute;left:-26px;bottom:-26px;width:120px;height:120px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font:900 15px/1.3 var(--serif);transform:rotate(-8deg);box-shadow:0 10px 30px -10px rgba(140,10,30,.6)}
+.stamp{position:absolute;left:-26px;bottom:-26px;width:120px;height:120px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font:900 20px/1.3 var(--serif);transform:rotate(-8deg);box-shadow:0 10px 30px -10px rgba(140,10,30,.6)}
 .stamp span{font:900 40px/1 var(--serif);display:block}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--ink);background:transparent;padding:12px 22px;border-radius:999px;font-weight:700;cursor:pointer;text-decoration:none;color:var(--ink);transition:transform .15s var(--ease),background .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn.primary{background:var(--red);border-color:var(--red);color:#fff}
-.btn.small{padding:8px 14px;font-size:14px}
+.btn.small{padding:8px 14px;font-size:20px}
 .btn:active{transform:translateY(1px)}
 
 /* ---------- agenda ---------- */
@@ -73,9 +73,9 @@ button,textarea,input{font:inherit;color:inherit}
 .agenda a:last-child{border-right:0}
 .agenda .n{font:900 64px/1 var(--serif);color:var(--red);opacity:.9}
 .agenda h3{font-size:22px;margin:8px 0 6px}
-.agenda p{font-size:15px;color:var(--ink-2);margin:0 0 10px}
-.agenda .t{font:500 12px/1 var(--mono);color:var(--ink-3);letter-spacing:.06em}
-.agenda .done-mark{position:absolute;top:24px;right:20px;font-size:12px;color:var(--ok);font-weight:700;opacity:0}
+.agenda p{font-size:20px;color:var(--ink-2);margin:0 0 10px}
+.agenda .t{font:500 20px/1 var(--mono);color:var(--ink-3);letter-spacing:.06em}
+.agenda .done-mark{position:absolute;top:24px;right:20px;font-size:20px;color:var(--ok);font-weight:700;opacity:0}
 .agenda a.visited .done-mark{opacity:1}
 .agenda a:hover h3{color:var(--red)}
 
@@ -88,7 +88,7 @@ button,textarea,input{font:inherit;color:inherit}
 .ask{margin-top:36px;max-width:640px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:22px}
 .ask label{display:block;font-weight:700;margin-bottom:10px}
 .ask textarea{width:100%;min-height:80px;background:transparent;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:12px;color:#fff;resize:vertical}
-.saved{font-size:12px;color:var(--ink-3);margin-top:6px;min-height:1em}
+.saved{font-size:20px;color:var(--ink-3);margin-top:6px;min-height:1em}
 .unit-open .saved{color:#a99f90}
 
 section.block{padding:88px 0 0}
@@ -100,7 +100,7 @@ section.block{padding:88px 0 0}
 /* chain */
 .chain{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:14px}
 .link{border-radius:var(--r);padding:26px;min-height:190px;transition:background .35s var(--ease),color .35s,border-color .35s}
-.link .lab{font:500 13px/1 var(--mono);letter-spacing:.08em;opacity:.85}
+.link .lab{font:500 20px/1 var(--mono);letter-spacing:.08em;opacity:.85}
 .link .txt{font:900 24px/1.5 var(--serif);margin-top:14px}
 .l1{background:var(--red);color:#fff}
 .l2{background:#5d5850;color:#fff}
@@ -113,7 +113,7 @@ section.block{padding:88px 0 0}
 .chain.flip .arrow{color:var(--ok)}
 .switch-row{display:flex;align-items:center;gap:16px;margin-top:22px;flex-wrap:wrap}
 .toggle{position:relative;display:inline-flex;background:var(--paper-2);border-radius:999px;padding:4px;border:1px solid var(--line)}
-.toggle button{border:0;background:transparent;padding:9px 18px;border-radius:999px;cursor:pointer;font-weight:700;color:var(--ink-2);font-size:15px}
+.toggle button{border:0;background:transparent;padding:9px 18px;border-radius:999px;cursor:pointer;font-weight:700;color:var(--ink-2);font-size:20px}
 .toggle button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .quote-line{font:700 20px/1.7 var(--serif);border-left:0;margin:34px 0 0;padding:20px 0 0;border-top:1px solid var(--line);max-width:36em}
 
@@ -121,8 +121,8 @@ section.block{padding:88px 0 0}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
 .card h3{font-size:22px;margin-bottom:8px}
-.case-story{font-size:16px;color:var(--ink-2);margin-bottom:22px}
-.who{font:500 13px/1 var(--mono);letter-spacing:.08em;color:var(--ink-3)}
+.case-story{font-size:20px;color:var(--ink-2);margin-bottom:22px}
+.who{font:500 20px/1 var(--mono);letter-spacing:.08em;color:var(--ink-3)}
 .verdict{font:900 56px/1.1 var(--serif);margin:12px 0}
 .case-pick{cursor:pointer;text-align:left;width:100%;transition:transform .2s var(--ease),border-color .2s,box-shadow .2s}
 .case-pick:hover{transform:translateY(-2px)}
@@ -131,7 +131,7 @@ section.block{padding:88px 0 0}
 .case-pick.edison[aria-expanded="true"]{border-color:var(--ink-3)}
 .case-pick.tesla[aria-expanded="true"]{border-color:var(--red);box-shadow:0 0 0 3px var(--red-wash)}
 .case-pick .tesla-v{color:var(--red)}
-.tap{font-size:13px;color:var(--ink-3);margin-top:6px}
+.tap{font-size:20px;color:var(--ink-3);margin-top:6px}
 
 /* motives */
 .motive{position:relative;overflow:hidden}
@@ -139,7 +139,7 @@ section.block{padding:88px 0 0}
 .example{margin-top:20px;padding:20px 24px;border-radius:var(--r);background:var(--paper-2)}
 .pitch{margin-top:20px}
 .pitch .toggle{margin-bottom:14px}
-.pitch-out{font:700 19px/1.7 var(--serif);min-height:3.4em;padding:18px 22px;border-radius:var(--r);border:1px dashed var(--red);background:var(--card)}
+.pitch-out{font:700 20px/1.7 var(--serif);min-height:3.4em;padding:18px 22px;border-radius:var(--r);border:1px dashed var(--red);background:var(--card)}
 
 /* stone vs float */
 .float-wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center}
@@ -148,12 +148,12 @@ section.block{padding:88px 0 0}
 .belief{display:flex;flex-direction:column;gap:14px}
 .belief button{all:unset;cursor:pointer;display:block;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;background:var(--card);transition:border-color .2s,background .2s}
 .belief button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.belief .bt{font:900 19px/1.4 var(--serif)}
-.belief .bq{font-size:16px;color:var(--ink-2);margin-top:8px;display:none}
+.belief .bt{font:900 20px/1.4 var(--serif)}
+.belief .bq{font-size:20px;color:var(--ink-2);margin-top:8px;display:none}
 .belief button[aria-expanded="true"] .bq{display:block}
 .belief button.stone[aria-expanded="true"]{background:var(--paper-2);border-color:var(--ink-3)}
 .belief button.ring[aria-expanded="true"]{border-color:var(--red);background:var(--red-wash)}
-.note{font-size:15px;color:var(--ink-2);margin-top:6px}
+.note{font-size:20px;color:var(--ink-2);margin-top:6px}
 
 /* exercise */
 .exercise{margin-top:88px;border:2px solid var(--ink);border-radius:20px;background:var(--card);overflow:hidden}
@@ -162,21 +162,21 @@ section.block{padding:88px 0 0}
 .ex-body{padding:30px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:28px}
 .step .num{font:900 40px/1 var(--serif);color:var(--red)}
-.step h4{margin:8px 0 4px;font-size:18px}
-.step p{font-size:15px;color:var(--ink-2);margin:0}
+.step h4{margin:8px 0 4px;font-size:20px}
+.step p{font-size:20px;color:var(--ink-2);margin:0}
 .fields{display:grid;gap:16px}
 .fields.three{grid-template-columns:repeat(3,1fr)}
-.field label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.field label{display:block;font-weight:700;font-size:20px;margin-bottom:6px}
 .field textarea,.field input{width:100%;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:12px 14px;resize:vertical;min-height:96px}
 .field input{min-height:0}
 .field textarea:focus,.field input:focus{border-color:var(--red);outline:none;box-shadow:0 0 0 3px var(--red-wash)}
-.outcome{margin-top:22px;font-size:15px;padding:14px 18px;border-radius:10px;background:var(--ok-wash);color:var(--ok);font-weight:700}
+.outcome{margin-top:22px;font-size:20px;padding:14px 18px;border-radius:10px;background:var(--ok-wash);color:var(--ok);font-weight:700}
 
 /* timer */
 .timer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .btn{white-space:nowrap}
 .timer .clock{font:500 30px/1 var(--mono);min-width:5ch;font-variant-numeric:tabular-nums}
-.timer .phase{font-size:13px;color:var(--ink-3);min-width:7em}
+.timer .phase{font-size:20px;color:var(--ink-3);min-width:7em}
 .timer.running .clock{color:var(--red)}
 .timer.finished .clock{color:var(--ok)}
 
@@ -188,18 +188,18 @@ section.block{padding:88px 0 0}
 .ac-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:var(--r);padding:22px;display:flex;flex-direction:column}
 .ac-front{background:var(--card);border:1px solid var(--line)}
 .ac-back{background:var(--ink);color:var(--paper);transform:rotateY(180deg)}
-.ac .idx{font:500 12px/1 var(--mono);letter-spacing:.1em;color:var(--ink-3)}
+.ac .idx{font:500 20px/1 var(--mono);letter-spacing:.1em;color:var(--ink-3)}
 .ac-back .idx{color:#ff8a98}
 .ac .say{font:900 21px/1.5 var(--serif);margin:12px 0 auto}
-.ac-back .say{font-size:19px}
-.ac .flipbtn{align-self:flex-start;margin-top:14px;border:0;background:none;padding:0;color:var(--red);font-weight:700;cursor:pointer;font-size:14px}
+.ac-back .say{font-size:20px}
+.ac .flipbtn{align-self:flex-start;margin-top:14px;border:0;background:none;padding:0;color:var(--red);font-weight:700;cursor:pointer;font-size:20px}
 .ac-back .flipbtn{color:#ff8a98}
-.ac .mine{display:flex;align-items:center;gap:8px;font-size:14px;margin-top:10px;color:var(--ink-2);cursor:pointer}
+.ac .mine{display:flex;align-items:center;gap:8px;font-size:20px;margin-top:10px;color:var(--ink-2);cursor:pointer}
 .ac .mine input{accent-color:var(--red);width:18px;height:18px}
 .ac.picked .ac-front{border-color:var(--red);box-shadow:0 0 0 3px var(--red-wash)}
-.flip-count{font:500 14px/1 var(--mono);color:var(--ink-3)}
-.group-label{font:700 15px/1 var(--sans);margin:30px 0 14px;display:flex;gap:12px;align-items:baseline}
-.group-label span{font-weight:400;color:var(--ink-3);font-size:14px}
+.flip-count{font:500 20px/1 var(--mono);color:var(--ink-3)}
+.group-label{font:700 20px/1 var(--sans);margin:30px 0 14px;display:flex;gap:12px;align-items:baseline}
+.group-label span{font-weight:400;color:var(--ink-3);font-size:20px}
 
 /* altitude */
 .alt{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
@@ -209,15 +209,15 @@ section.block{padding:88px 0 0}
 .lvl:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .lvl .bar-v{width:10px;border-radius:5px;background:var(--line);transition:background .25s}
 .lvl[data-l="1"] .bar-v{height:28px}.lvl[data-l="2"] .bar-v{height:44px}.lvl[data-l="3"] .bar-v{height:60px}
-.lvl .nm{font:900 18px/1.3 var(--serif)}
-.lvl .see{font-size:15px;color:var(--ink-2)}
+.lvl .nm{font:900 20px/1.3 var(--serif)}
+.lvl .see{font-size:20px;color:var(--ink-2)}
 .lvl[aria-pressed="true"]{border-color:var(--red);background:var(--red-wash)}
 .lvl[aria-pressed="true"] .bar-v{background:var(--red)}
-.alt-hint{font-size:15px;font-weight:700;color:var(--red);min-height:1.6em}
+.alt-hint{font-size:20px;font-weight:700;color:var(--red);min-height:1.6em}
 
 /* regret */
 .regret .card{position:relative}
-.regret .tag{display:inline-block;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.regret .tag{display:inline-block;font-size:20px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
 .regret .ok .tag{background:var(--ok-wash);color:var(--ok)}
 .regret .bad{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .regret .bad .tag{background:var(--red);color:#fff}
@@ -232,8 +232,8 @@ section.block{padding:88px 0 0}
 .tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
 .tl li{position:relative;padding:0 0 26px 44px}
 .tl li::before{content:"";position:absolute;left:4px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
-.tl h4{margin:0 0 4px;font-size:17px}
-.tl p{margin:0;font-size:15px;color:var(--ink-2)}
+.tl h4{margin:0 0 4px;font-size:20px}
+.tl p{margin:0;font-size:20px;color:var(--ink-2)}
 
 /* three layers */
 .layers-wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center}
@@ -242,9 +242,9 @@ section.block{padding:88px 0 0}
 .layer{border-radius:var(--r);border:1px solid var(--line);background:var(--card);padding:20px 22px;opacity:.35;transform:translateX(8px);transition:all .35s var(--ease)}
 .layer.show{opacity:1;transform:none}
 .layer:nth-child(2){margin-left:20px}.layer:nth-child(3){margin-left:40px;border-color:var(--red)}
-.layer .lv{font:500 12px/1 var(--mono);letter-spacing:.1em;color:var(--red)}
+.layer .lv{font:500 20px/1 var(--mono);letter-spacing:.1em;color:var(--red)}
 .layer .qq{font:900 20px/1.5 var(--serif);margin:8px 0 6px}
-.layer .aa{font-size:15px;color:var(--ink-2)}
+.layer .aa{font-size:20px;color:var(--ink-2)}
 .layer .aa::before{content:"來賓：";font-weight:700;color:var(--ink-3)}
 .layer-ctrl{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
 
@@ -252,7 +252,7 @@ section.block{padding:88px 0 0}
 .scripts{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .script{background:var(--red);color:#fff;border-radius:var(--r);padding:28px;display:flex;flex-direction:column}
 .script.alt2{background:var(--ink)}
-.script .when{font-size:14px;opacity:.85}
+.script .when{font-size:20px;opacity:.85}
 .script .line{font:900 26px/1.55 var(--serif);margin:14px 0 22px;flex:1}
 .script .btn{border-color:rgba(255,255,255,.6);color:#fff;align-self:flex-start}
 
@@ -262,11 +262,11 @@ section.block{padding:88px 0 0}
 .bubble.me{border-radius:18px 18px 4px 18px;background:var(--ink);color:var(--paper)}
 .sim-row{display:flex}.sim-row.r{justify-content:flex-end}
 .choices{display:grid;gap:10px;margin-top:6px}
-.choice{text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:14px 18px;cursor:pointer;transition:border-color .15s,background .15s;font-size:16px}
+.choice{text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:14px 18px;cursor:pointer;transition:border-color .15s,background .15s;font-size:20px}
 .choice:hover{border-color:var(--ink-3)}
 .choice.right{border-color:var(--ok);background:var(--ok-wash)}
 .choice.wrong{border-color:var(--red);background:var(--red-wash)}
-.feedback{margin-top:14px;font-size:15px;min-height:1.6em}
+.feedback{margin-top:14px;font-size:20px;min-height:1.6em}
 .feedback b{font-family:var(--serif)}
 
 /* checklist */
@@ -274,10 +274,10 @@ section.block{padding:88px 0 0}
 .ring{position:relative;width:220px;height:220px}
 .ring svg{transform:rotate(-90deg)}
 .ring .val{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:900 54px/1 var(--serif)}
-.ring .val small{display:block;font:500 13px/1.4 var(--sans);color:var(--ink-3);margin-top:6px}
+.ring .val small{display:block;font:500 20px/1.4 var(--sans);color:var(--ink-3);margin-top:6px}
 .checks{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .checks li{border-bottom:1px solid var(--line)}
-.checks label{display:flex;gap:16px;align-items:center;padding:18px 4px;cursor:pointer;font:700 18px/1.5 var(--serif)}
+.checks label{display:flex;gap:16px;align-items:center;padding:18px 4px;cursor:pointer;font:700 20px/1.5 var(--serif)}
 .checks input{appearance:none;flex:none;width:26px;height:26px;border:2px solid var(--ink-3);border-radius:7px;display:grid;place-items:center;cursor:pointer;transition:all .15s}
 .checks input:checked{background:var(--red);border-color:var(--red)}
 .checks input:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
@@ -286,9 +286,18 @@ section.block{padding:88px 0 0}
 /* quiz */
 .quiz{display:grid;gap:18px}
 .qz{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
-.qz h4{font:900 19px/1.5 var(--serif);margin:0 0 14px}
+.qz h4{font:900 20px/1.5 var(--serif);margin:0 0 14px}
 .qz .opts{display:grid;gap:8px}
 .score{font:900 22px/1.4 var(--serif);margin-top:8px}
+.report-box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,4vw,36px);position:relative}
+.fields.two-col{grid-template-columns:1fr 1fr}.field input#me-name,.field input#me-chapter{font-size:20px;min-height:54px}
+.req{color:var(--red)}.prog-h{font-size:24px;margin:26px 0 10px}.prog-h span{color:var(--red)}
+.prog{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 22px}
+.prog li{display:flex;gap:10px;align-items:baseline;font-size:20px;color:var(--ink-3)}
+.prog li::before{content:"○";flex:none;color:var(--ink-3);font-weight:700}
+.prog li.done{color:var(--ink)}.prog li.done::before{content:"✓";color:var(--ok)}
+.report-msg{margin:16px 0 0;font-size:20px;min-height:1.6em}.report-msg a{color:var(--red);font-weight:700}
+@media(max-width:720px){.fields.two-col,.prog{grid-template-columns:1fr}}
 
 /* takeaway */
 .take{margin-top:110px;background:var(--red);color:#fff;padding:110px 0;text-align:center;position:relative;overflow:hidden}
@@ -299,8 +308,8 @@ section.block{padding:88px 0 0}
 .take .cta-row{justify-content:center}
 .take .btn{border-color:#fff;color:#fff}
 .take .btn.primary{background:#fff;color:var(--red)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--ink-3)}
-.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:12px 22px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:all .25s var(--ease);z-index:99}
+footer{padding:36px 0 48px;font-size:20px;color:var(--ink-3)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:12px 22px;border-radius:999px;font-size:20px;opacity:0;pointer-events:none;transition:all .25s var(--ease);z-index:99}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
@@ -312,7 +321,7 @@ footer{padding:36px 0 48px;font-size:14px;color:var(--ink-3)}
   .chain{grid-template-columns:1fr}
   .arrow{transform:rotate(90deg);justify-self:center}
   .duo,.scripts,.steps,.fields.three{grid-template-columns:1fr}
-  .stamp{left:auto;right:12px;bottom:-30px;width:96px;height:96px;font-size:13px}
+  .stamp{left:auto;right:12px;bottom:-30px;width:96px;height:96px;font-size:20px}
   .stamp span{font-size:30px}
   .brand small{display:none}
   .ring{margin:0 auto}
@@ -331,7 +340,7 @@ footer{padding:36px 0 48px;font-size:14px;color:var(--ink-3)}
 
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="#top">BNI <b>·</b> 來賓接待 <small class="muted" style="font:500 13px var(--sans)">互動教材</small></a>
+    <a class="brand" href="#top">BNI <b>·</b> 來賓接待 <small class="muted" style="font:500 20px var(--sans)">互動教材</small></a>
     <nav aria-label="章節">
       <a href="#agenda">流程</a>
       <a href="#u1">單元一</a>
@@ -339,6 +348,7 @@ footer{padding:36px 0 48px;font-size:14px;color:var(--ink-3)}
       <a href="#u3">單元三</a>
       <a href="#check">自我檢核</a>
       <a href="#quiz">小測驗</a>
+      <a href="#report">學習報告</a>
     </nav>
   </div>
   <div class="progress" id="progress" aria-hidden="true"></div>
@@ -418,7 +428,7 @@ footer{padding:36px 0 48px;font-size:14px;color:var(--ink-3)}
         <button type="button" aria-pressed="true" data-chain="a">原本的假設</button>
         <button type="button" aria-pressed="false" data-chain="b">換一個假設</button>
       </div>
-      <span class="muted" style="font-size:15px">同一位來賓，只差在你心裡的那一句話。</span>
+      <span class="muted" style="font-size:20px">同一位來賓，只差在你心裡的那一句話。</span>
     </div>
     <p class="quote-line">人生與事業上遇到的困難，幾乎都能追回到某個假設。<br>想改變結果，先從改變假設開始。</p>
   </section>
@@ -622,7 +632,7 @@ footer{padding:36px 0 48px;font-size:14px;color:var(--ink-3)}
     </div>
     <div class="story">
       <blockquote>他被熱情邀請去參訪，原本沒打算加入，也沒人逼他。但他在現場看到律師、設計師、大型廣告業者——平常很難接觸的人，在這裡每週都能見到。<br><strong>他自己發現了自己需要的東西。</strong>
-        <div class="muted" style="font:500 13px var(--mono);margin-top:14px;letter-spacing:.08em">— 一位來賓的經驗</div></blockquote>
+        <div class="muted" style="font:500 20px var(--mono);margin-top:14px;letter-spacing:.08em">— 一位來賓的經驗</div></blockquote>
       <ol class="tl">
         <li><h4>我們的責任</h4><p>從他到場一路陪到會議結束，讓他有機會看見自己需要的。</p></li>
         <li><h4>他的選擇</h4><p>來賓帶著自己的假設來；好的接待過程，會讓他自己改變想法。</p></li>
@@ -731,6 +741,28 @@ footer{padding:36px 0 48px;font-size:14px;color:var(--ink-3)}
     <div class="quiz" id="quiz-list"></div>
     <p class="score" id="quiz-score" aria-live="polite"></p>
   </section>
+
+  <!-- REPORT（2026-10-25：玩完產生一份學習報告，存在 event.bymyway.com、可分享可列印） -->
+  <section class="block" id="report">
+    <div class="head">
+      <p class="eyebrow">最後一步</p>
+      <div><h2>產生我的學習報告</h2><p>把你在三個單元寫下的答案、接待演練與小測驗的成績，整理成一份報告。報告有自己的網址，可以存成 PDF、傳給夥伴，講師也會收到。</p></div>
+    </div>
+    <div class="report-box">
+      <div class="fields two-col">
+        <div class="field"><label for="me-name">你的姓名 <span class="req">*</span></label><input id="me-name" autocomplete="name" placeholder="例如：王小明"></div>
+        <div class="field"><label for="me-chapter">所屬分會 <span class="muted">（可不填）</span></label><input id="me-chapter" placeholder="例如：真誠分會"></div>
+      </div>
+      <input type="text" id="me-web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <h3 class="prog-h">完成進度 <span id="prog-n"></span></h3>
+      <ul class="prog" id="prog"></ul>
+      <div class="cta-row">
+        <button type="button" class="btn primary" id="make-report">產生我的學習報告 →</button>
+        <a class="btn" id="last-report" target="_blank" rel="noopener" hidden>打開我上次的報告</a>
+      </div>
+      <p class="report-msg" id="report-msg" aria-live="polite"></p>
+    </div>
+  </section>
 </div>
 
 <section class="take">
@@ -754,8 +786,8 @@ footer{padding:36px 0 48px;font-size:14px;color:var(--ink-3)}
 (()=>{
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const KEY='bni-assume-v1';
-const store=JSON.parse(localStorage.getItem(KEY)||'{}');
-const save=()=>localStorage.setItem(KEY,JSON.stringify(store));
+let store={};try{store=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}try{renderProgress()}catch(e){}};
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),1800)};
 
 /* progress + nav highlight */
@@ -846,7 +878,7 @@ const SIM=[
         ['那你回去想想，想好再告訴我。',0,'「他想加入，自己會說」——你不開口，他不好意思申請。']]}];
 let si=0,good=0;const log=$('#sim-log'),ch=$('#sim-choices'),fb=$('#sim-fb');
 const bubble=(t,me)=>{const r=document.createElement('div');r.className='sim-row'+(me?' r':'');r.innerHTML=`<div class="bubble${me?' me':''}"></div>`;r.firstChild.textContent=t;log.appendChild(r)};
-function simStep(){ch.innerHTML='';if(si>=SIM.length){fb.innerHTML=`<b>演練完成：</b>${good} / ${SIM.length} 步一次就選對。`;
+function simStep(){ch.innerHTML='';if(si>=SIM.length){fb.innerHTML=`<b>演練完成：</b>${good} / ${SIM.length} 步一次就選對。`;store.sim={good,total:SIM.length};save();
    const b=document.createElement('button');b.className='btn small';b.textContent='再演練一次';b.onclick=()=>{si=0;good=0;log.innerHTML='';fb.textContent='';simStep()};ch.appendChild(b);return}
  const s=SIM[si];bubble('來賓：'+s.guest,false);let tried=false;
  s.opts.forEach(([t,ok,why])=>{const b=document.createElement('button');b.type='button';b.className='choice';b.textContent=t;
@@ -884,10 +916,59 @@ let ans={};
 Q.forEach(([q,os,c,why],i)=>{const d=document.createElement('div');d.className='qz';d.innerHTML=`<h4>${i+1}. ${q}</h4><div class="opts" role="group" aria-label="第 ${i+1} 題選項"></div><div class="feedback" aria-live="polite"></div>`;
  const box=$('.opts',d),f=$('.feedback',d);
  os.forEach((o,j)=>{const b=document.createElement('button');b.type='button';b.className='choice';b.textContent=o;
-  b.onclick=()=>{if(i in ans)return;ans[i]=j===c;$$('.choice',box).forEach((x,k)=>{x.disabled=true;if(k===c)x.classList.add('right')});if(j!==c)b.classList.add('wrong');
+  b.onclick=()=>{if(i in ans)return;ans[i]=j===c;store.quiz=store.quiz||{};if(store.quiz[i]!==j){store.quiz[i]=j;save()}$$('.choice',box).forEach((x,k)=>{x.disabled=true;if(k===c)x.classList.add('right')});if(j!==c)b.classList.add('wrong');
    f.innerHTML=(j===c?'<b>答對了！</b>':'<b>正確答案已標示：</b>')+why;
    if(Object.keys(ans).length===Q.length){const s=Object.values(ans).filter(Boolean).length;$('#quiz-score').textContent=`你答對了 ${s} / ${Q.length} 題。`+(s===Q.length?'下一次接待，你已經準備好了。':'回到上面的單元再看一次吧。')}};box.appendChild(b)});
- $('#quiz-list').appendChild(d)});
+ $('#quiz-list').appendChild(d);if(store.quiz&&store.quiz[i]!=null)$$('.choice',box)[store.quiz[i]]?.click()});
+
+/* report（2026-10-25）：整理全部作答 → 送到 event.bymyway.com 存成一份有網址的報告 */
+const me=store.me||{},nameEl=$('#me-name'),chEl=$('#me-chapter');nameEl.value=me.name||'';chEl.value=me.chapter||'';
+[nameEl,chEl].forEach(el=>el.addEventListener('input',()=>{store.me={name:nameEl.value,chapter:chEl.value};save()}));
+const filled=k=>!!((store.n||{})[k]||'').trim();
+function steps(){const q=store.quiz||{};return [
+ ['開場：寫下判斷錯的一次',filled('open')],
+ ['練習一：拆解接待經驗',['e1a','e1b','e1c','e1d'].every(filled)],
+ ['單元二：勾出我的兩個盲點',(store.picked||[]).length===2],
+ ['練習二：改寫盲點並寫下次怎麼做',(store.picked||[]).length===2&&(store.picked||[]).every(i=>filled('bl'+i))&&filled('e2c')],
+ ['接待對話演練走完',!!store.sim],
+ ['練習三：兩人演練紀錄',['e3a','e3b','e3c'].every(filled)],
+ ['自我檢核勾過一次',(store.check||[]).some(Boolean)],
+ ['四題小測驗',Object.keys(q).length===Q.length]]}
+function renderProgress(){const box=$('#prog');if(!box)return;const st=steps();box.innerHTML='';
+ st.forEach(([t,ok])=>{const li=document.createElement('li');li.textContent=t;li.classList.toggle('done',ok);box.appendChild(li)});
+ $('#prog-n').textContent=`${st.filter(x=>x[1]).length} / ${st.length}`}
+renderProgress();
+const lastA=$('#last-report');if(store.reportUrl){lastA.href=store.reportUrl;lastA.hidden=false}
+function buildReport(){const n=store.n||{},v=k=>(n[k]||'').trim(),q=store.quiz||{};
+ const qGot=Object.entries(q).filter(([i,j])=>Q[i]&&Q[i][2]===j).length,cks=$$('#checks input'),ckN=cks.filter(c=>c.checked).length;
+ const sections=[
+  {title:'開場提問',items:[{label:'你上一次對一個人的判斷，後來證明是錯的，是什麼時候？',value:v('open')}]},
+  {title:'練習一：拆解一次自己的接待經驗',items:[['當時我的假設','e1a'],['我因此做了什麼','e1b'],['結果如何','e1c'],['如果換一個假設，會有什麼不同？','e1d']].map(([l,k])=>({label:l,value:v(k)}))},
+  {title:'練習二：找出自己的接待盲點',items:[...(store.picked||[]).map(i=>({label:'我常有的假設：'+A[i][0]+'　→ 改寫成提醒自己的話',value:v('bl'+i)})),
+    {label:'這個假設曾讓我錯過哪一位來賓？下次要怎麼做？',value:v('e2c')}]},
+  {title:'練習三：兩人一組演練接待對話',items:[['我找到的來賓真正原因','e3a'],['我說出的那一句邀請','e3b'],['夥伴說我做得好的地方','e3c']].map(([l,k])=>({label:l,value:v(k)}))},
+  {title:'每次接待後的自我檢核',items:cks.map(c=>({label:c.nextElementSibling.textContent,value:c.checked?'✓ 做到了':'這次還沒做到'}))},
+  {title:'四題小測驗',items:Q.map(([qq,os,c],i)=>({label:`${i+1}. ${qq}`,value:q[i]==null?'':`我的答案：${os[q[i]]}${q[i]===c?'（答對）':'（正確答案：'+os[c]+'）'}`}))}];
+ const scores=[{label:'小測驗答對',got:qGot,total:Q.length},{label:'自我檢核做到',got:ckN,total:cks.length}];
+ if(store.sim)scores.splice(1,0,{label:'接待演練一次選對',got:store.sim.good,total:store.sim.total});
+ const fb=[],todo=steps().filter(x=>!x[1]).map(x=>x[0]);
+ if(Object.keys(q).length===Q.length)fb.push(qGot===Q.length?'四題全對：三個接待原則你已經抓到重點了。':`小測驗答對 ${qGot} 題，答錯的題目在報告最後有正確答案，回到對應單元再看一次。`);
+ if(store.sim)fb.push(store.sim.good===store.sim.total?'接待演練每一步都一次選對：先問三層、再明確邀請，你做得很到位。':`接待演練有 ${store.sim.total-store.sim.good} 步選錯過，記得：不替來賓下結論，先問「為什麼」。`);
+ (store.picked||[]).forEach(i=>fb.push(`你的盲點${A[i][0]}——換個角度想：${A[i][1]}。`));
+ if(todo.length)fb.push('還沒完成：'+todo.join('、')+'。補完後可以再產生一次報告。');
+ return {game:'你的假設對了嗎？BNI 來賓接待工作坊',sections,scores,feedback:fb,takeaway:'先問清楚，再明確邀請；他的選擇，讓他自己做。'}}
+$('#make-report').onclick=async()=>{const msg=$('#report-msg'),name=nameEl.value.trim();
+ if(!name){msg.textContent='請先填寫你的姓名，報告才知道是誰的。';nameEl.focus();return}
+ if(location.hostname!=='event.bymyway.com'){msg.innerHTML='請到 <a href="https://event.bymyway.com/curated/bni-gusest/#report">event.bymyway.com 版本</a> 產生報告。';return}
+ const btn=$('#make-report');btn.disabled=true;msg.textContent='報告產生中……';const w=window.open('','_blank');
+ try{const r=await fetch('/api/game/report',{method:'POST',headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({site:'bni-gusest',name,chapter:chEl.value.trim(),website:$('#me-web').value,...buildReport()})});
+  const j=await r.json();if(!j.ok)throw new Error(j.error||'送出失敗');
+  store.reportUrl=j.url;save();lastA.href=j.url;lastA.hidden=false;
+  msg.innerHTML=`報告完成！<a href="${j.url}" target="_blank" rel="noopener">打開我的學習報告 →</a>`;
+  if(w)w.location=j.url;else location.href=j.url}
+ catch(e){if(w)w.close();msg.textContent=(e.message||'網路連線失敗')+'。可以先按下面的「下載我的練習筆記」保存。'}
+ finally{btn.disabled=false}};
 
 /* export notes */
 $('#export').onclick=()=>{const n=store.n||{},g=k=>(n[k]||'（未填寫）').trim();
